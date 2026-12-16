@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070c15">
+  <meta name="description" content="Discover and download the latest games from ValleyTale Studios.">
+  <link rel="canonical" href="https://valleytalestudios.com/links/">
+  <meta property="og:title" content="ValleyTale Studios — Games">
+  <meta property="og:description" content="Discover our games. Available on the App Store.">
+  <meta property="og:url" content="https://valleytalestudios.com/links/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://valleytalestudios.com/links/assets/valleytale-logo.webp">
+  <link rel="icon" href="assets/valleytale-logo.webp" type="image/webp">
+  <title>ValleyTale Studios — Games</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #070c15;
+      --surface: #111a28;
+      --foreground: #f5f5f7;
+      --muted: #a7b3c5;
+      --gold: #e8c987;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      background: radial-gradient(ellipse at 50% 5%, #142136 0%, #0a111d 32%, var(--background) 72%);
+      color: var(--foreground);
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: min(100%, 560px);
+      margin: 0 auto;
+      padding: max(24px, env(safe-area-inset-top)) 20px max(34px, env(safe-area-inset-bottom));
+    }
+    header { text-align: center; padding: 5px 0 25px; }
+    .brand { display: block; width: min(100%, 335px); height: auto; margin: 0 auto 16px; mix-blend-mode: screen; }
+    h1 { margin: 0; font-size: clamp(29px, 6vw, 36px); letter-spacing: -.045em; font-weight: 720; line-height: 1.15; }
+    .games { display: grid; gap: 12px; }
+    .game {
+      --accent: #73ebed;
+      position: relative;
+      display: grid;
+      grid-template-columns: 90px minmax(0, 1fr) 22px;
+      align-items: center;
+      gap: 15px;
+      padding: 15px;
+      min-height: 126px;
+      color: inherit;
+      text-decoration: none;
+      border: 1px solid #293a4d;
+      border-radius: 22px;
+      background: linear-gradient(120deg, #152338, #111a28 58%);
+      box-shadow: 0 10px 24px #0003;
+      transition: border-color .2s, transform .2s, background .2s;
+    }
+    .game.train { --accent: #f0cb83; background: linear-gradient(120deg,#29251e,#151d2b 62%); border-color:#3c3b38; }
+    .game:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .game:active { transform: scale(.985); }
+    .app-icon { width: 90px; height: 90px; display: block; border-radius: 21px; box-shadow: 0 4px 14px #0005; }
+    .game-name { display: block; font-size: 19px; line-height: 1.2; margin-bottom: 4px; font-weight: 720; letter-spacing: -.025em; }
+    .subtitle { display: block; color: var(--muted); font-size: 14px; line-height: 1.35; }
+    .action { display: block; font-weight: 650; color: var(--accent); font-size: 13px; margin-top: 12px; line-height: 1.25; }
+    .arrow { color: var(--accent); font-size: 25px; line-height: 1; text-align:center; }
+    .more { margin-top: 26px; display: grid; gap: 10px; }
+    .link {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 57px; padding: 0 17px; color: #e1e6ee; text-decoration: none;
+      border: 1px solid #293544; border-radius: 16px; background: #101927;
+      font-weight: 600; font-size: 15px; transition: border-color .2s, background .2s;
+    }
+    .link:hover { border-color: var(--gold); background: #152034; }
+    .link .arrow { color: var(--gold); font-size: 22px; }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    footer { margin-top: 29px; text-align: center; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    footer nav { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 18px; margin-bottom: 10px; }
+    footer a { text-decoration: none; color: var(--muted); }
+    footer a:hover { color: var(--foreground); text-decoration: underline; }
+    @media (max-width: 380px) {
+      main { padding-left: 14px; padding-right: 14px; }
+      .game { grid-template-columns: 72px minmax(0,1fr) 18px; padding: 12px; gap: 12px; }
+      .app-icon { width: 72px; height: 72px; border-radius: 17px; }
+      .game-name { font-size: 17px; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } .game:hover, .game:active { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="brand" src="assets/valleytale-logo.webp" alt="ValleyTale Studios" width="720" height="360">
+      <h1>Discover our games</h1>
+    </header>
+    <section class="games" aria-label="Available games">
+      <a class="game" href="https://apps.apple.com/app/id6827752666" aria-label="Download Neon Blocks: Puzzle Adventure on the App Store">
+        <img class="app-icon" src="assets/neon-blocks.webp" alt="" width="90" height="90">
+        <span>
+          <span class="game-name">Neon Blocks</span>
+          <span class="subtitle">Puzzle Adventure</span>
+          <span class="action">Download on the App Store</span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="game train" href="https://apps.apple.com/app/id6840149786" aria-label="Download Tiny Trains: Railway Escape on the App Store">
+        <img class="app-icon" src="assets/tiny-trains.webp" alt="" width="90" height="90">
+        <span>
+          <span class="game-name">Tiny Trains</span>
+          <span class="subtitle">Railway Escape</span>
+          <span class="action">Download on the App Store</span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </section>
+    <nav class="more" aria-label="More from ValleyTale Studios">
+      <a class="link" href="/"><span>Official website</span><span class="arrow" aria-hidden="true">›</span></a>
+      <a class="link" href="https://www.instagram.com/valleytalestudios/"><span>Instagram</span><span class="arrow" aria-hidden="true">›</span></a>
+    </nav>
+    <footer>
+      <nav aria-label="Support and legal information"><a href="/legal/contact/">Contact</a><a href="/legal/">Legal</a><a href="/legal/website-privacy/">Privacy</a></nav>
+      <div>© 2026 ValleyTale Studios</div>
+    </footer>
+  </main>
+</body>
+</html>
