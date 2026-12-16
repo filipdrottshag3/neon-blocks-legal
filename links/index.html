@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#070c15">
-  <meta name="description" content="Discover and download the latest games from ValleyTale Studios.">
+  <meta name="description" content="Explore games from ValleyTale Studios, including new releases and upcoming titles.">
   <link rel="canonical" href="https://valleytalestudios.com/links/">
   <meta property="og:title" content="ValleyTale Studios — Games">
-  <meta property="og:description" content="Discover our games. Available on the App Store.">
+  <meta property="og:description" content="Explore our games, upcoming releases and official website.">
   <meta property="og:url" content="https://valleytalestudios.com/links/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://valleytalestudios.com/links/assets/valleytale-logo.webp">
@@ -41,6 +41,15 @@
     .brand { display: block; width: min(100%, 335px); height: auto; margin: 0 auto 16px; mix-blend-mode: screen; }
     h1 { margin: 0; font-size: clamp(29px, 6vw, 36px); letter-spacing: -.045em; font-weight: 720; line-height: 1.15; }
     .games { display: grid; gap: 12px; }
+    .section-title { margin: 24px 2px 10px; font-size: 13px; font-weight: 650; color: var(--gold); letter-spacing: .10em; text-transform: uppercase; }
+    .official { background: linear-gradient(110deg,#202c40,#111a28); border-color: #9c8356; min-height: 60px; color: var(--gold); }
+    .official .website-label { display: grid; gap: 2px; }
+    .official small { font-size: 12px; color: var(--muted); font-weight: 450; }
+    .game.upcoming { --accent: #e8c987; min-height: 100px; grid-template-columns: 66px minmax(0,1fr) 22px; background: #101927; }
+    .game.upcoming .app-icon { width: 66px; height: 66px; border-radius: 16px; }
+    .game.upcoming .game-name { font-size: 17px; }
+    .game.upcoming .action { font-size: 12px; margin-top: 6px; color: var(--gold); }
+    .game.upcoming:hover { border-color: var(--gold); }
     .game {
       --accent: #73ebed;
       position: relative;
@@ -85,6 +94,8 @@
       .game { grid-template-columns: 72px minmax(0,1fr) 18px; padding: 12px; gap: 12px; }
       .app-icon { width: 72px; height: 72px; border-radius: 17px; }
       .game-name { font-size: 17px; }
+      .game.upcoming { grid-template-columns: 60px minmax(0,1fr) 18px; }
+      .game.upcoming .app-icon { width: 60px; height: 60px; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } .game:hover, .game:active { transform: none; } }
   </style>
@@ -95,7 +106,11 @@
       <img class="brand" src="assets/valleytale-logo.webp" alt="ValleyTale Studios" width="720" height="360">
       <h1>Discover our games</h1>
     </header>
-    <section class="games" aria-label="Available games">
+    <a class="link official" href="/" aria-label="Visit the official ValleyTale Studios website">
+      <span class="website-label"><span>Official website</span><small>valleytalestudios.com</small></span><span class="arrow" aria-hidden="true">›</span>
+    </a>
+    <h2 class="section-title" id="available">Available now</h2>
+    <section class="games" aria-labelledby="available">
       <a class="game" href="https://apps.apple.com/app/id6827752666" aria-label="Download Neon Blocks: Puzzle Adventure on the App Store">
         <img class="app-icon" src="assets/neon-blocks.webp" alt="" width="90" height="90">
         <span>
@@ -115,8 +130,25 @@
         <span class="arrow" aria-hidden="true">›</span>
       </a>
     </section>
+    <h2 class="section-title" id="upcoming">Coming soon</h2>
+    <section class="games" aria-labelledby="upcoming">
+      <a class="game upcoming" href="/#number-match-10" aria-label="Number Match 10, coming soon — view the game on our website">
+        <img class="app-icon" src="/assets/number-match.webp" alt="" width="66" height="66" loading="lazy">
+        <span><span class="game-name">Number Match 10</span><span class="action">Coming soon</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="game upcoming" href="/#sliding-blocks" aria-label="Sliding Blocks, coming soon — view the game on our website">
+        <img class="app-icon" src="/assets/sliding-blocks.webp" alt="" width="66" height="66" loading="lazy">
+        <span><span class="game-name">Sliding Blocks</span><span class="action">Coming soon</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="game upcoming" href="/#deckparty" aria-label="DeckParty, coming soon — view the game on our website">
+        <img class="app-icon" src="/assets/deckparty.webp" alt="" width="66" height="66" loading="lazy">
+        <span><span class="game-name">DeckParty</span><span class="action">Coming soon</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </section>
     <nav class="more" aria-label="More from ValleyTale Studios">
-      <a class="link" href="/"><span>Official website</span><span class="arrow" aria-hidden="true">›</span></a>
       <a class="link" href="https://www.instagram.com/valleytalestudios/"><span>Instagram</span><span class="arrow" aria-hidden="true">›</span></a>
     </nav>
     <footer>
